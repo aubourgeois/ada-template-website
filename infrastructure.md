@@ -6,6 +6,8 @@ layout: default
 
 ## Infrastructure of the biking system
 
+Our analysis continues with the possible arrangements that could benefit the Divvy network
+
 1) montrer l'importance de la sécurité dans le réseaux de vélo
     les crash augmentent fortement avec l'augmentation du nombre de trip dans le réseaux
     la cause principales est la présence dans le traffic routier 'with traffic' ou à des crossings
