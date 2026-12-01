@@ -4,7 +4,46 @@ layout: default
 
 # Bike to the future: How can Chicago improve its Public bike share system to better serve its citizens? 
 
+## Divvy's evolution over the years
+
+Our analysis must start with a dive into Divvy's usage and into its user's habits! Let's start by looking at how the network is used throughout different time periods:
+
+### Some numbers
+Chiffres sur le réseau, nombre de trips depuis 2021 0u 2022 et nombre de stations en 2026
+
+Our analysis reveals that Divvy's usage has increased drastically after covid [Fig.1], following this, the data collected after 2022 will be used for all computations as it represents current habits of the users of the network.
+
+![Cycling infrastructure in Chicago]({{ '/assets/img/years_usage.png' | relative_url }})
+
+*Figure 1. Evolution of bike trips over time.*
+
+
+  
+
+### Size of the network
+Map: map des stations par nombre de docks 
+
+![Cycling infrastructure in Chicago]({{ '/assets/img/docks_per_station.png' | relative_url }})
+
+*Figure 2. Size of Divvy stations*
+
+### Divvy usage
+Map: map des nombre de trips moyens par jour et par station
+
+
+![Cycling infrastructure in Chicago]({{ '/assets/img/arr_and_dep.png' | relative_url }})
+
+*Figure 3. Bike flow through Divvy stations*
+
+
+
+
+
+
+
 ## Optimization of the biking system
+
+
 
 état du réseau
 
